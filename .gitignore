@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+/media
+/staticfiles
+
+# React
+/frontend-web/node_modules
+/frontend-web/build
+/frontend-web/.env.local
+/frontend-web/.env.development.local
+/frontend-web/.env.test.local
+/frontend-web/.env.production.local
+/frontend-web/npm-debug.log*
+/frontend-web/yarn-debug.log*
+/frontend-web/yarn-error.log*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# PyQt
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# Uploads
+/backend/uploads/*
+!/backend/uploads/.gitkeep
+
+# System files
+Thumbs.db

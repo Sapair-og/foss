@@ -1,0 +1,131 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                  CHEMICAL EQUIPMENT VISUALIZER                             ║
+║                        QUICK REFERENCE CARD                                ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  🚀 EASIEST WAY TO START (RECOMMENDED)                                   │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  Windows Users:
+    → Double-click START.bat
+  
+  Command Line:
+    → python run_project.py --auto
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  📋 ALL AVAILABLE COMMANDS                                               │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  Start Everything (Auto Mode):
+    python run_project.py --auto
+
+  Start Backend Only:
+    python run_project.py --backend-only --auto
+
+  Start Desktop App Only:
+    python run_project.py --desktop-only --auto
+
+  Start Backend + Web (No Desktop):
+    python run_project.py --no-desktop --auto
+
+  Interactive Mode (with prompts):
+    python run_project.py
+
+  Show Help:
+    python run_project.py --help
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  🔗 ACCESS POINTS (After Starting)                                       │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  Backend API:     http://localhost:8000
+  Web Frontend:    http://localhost:3000
+  Desktop App:     Separate window opens automatically
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  ⚡ WHAT'S DIFFERENT FROM BEFORE                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  OLD WAY (RUN_ALL.bat):
+    ✗ 3 separate terminal windows
+    ✗ Crashes if port already in use
+    ✗ Manual cleanup required
+  
+  NEW WAY (run_project.py):
+    ✓ Single command
+    ✓ Auto-detects port conflicts
+    ✓ Clean shutdown with Ctrl+C
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  🛠️ TROUBLESHOOTING                                                      │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  Problem: "Port 8000 already in use"
+  Solution: Use --auto flag, it will use existing backend
+
+  Problem: Desktop app can't connect
+  Solution: Start backend first:
+           python run_project.py --backend-only --auto
+
+  Problem: "node_modules not found"
+  Solution: cd frontend-web && npm install
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  📚 DOCUMENTATION FILES                                                   │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  START_HERE.md              → Begin here (quick start)
+  SOLUTION_SUMMARY.txt       → What was fixed
+  USAGE_GUIDE.md             → Detailed usage instructions
+  COMPARISON.md              → Before vs after comparison
+  README_IMPROVEMENTS.md     → Complete improvements list
+  QUICK_REFERENCE.txt        → This file
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  💡 PRO TIPS                                                              │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  1. Always use --auto flag for hassle-free startup
+  2. Press Ctrl+C once to stop everything cleanly
+  3. Backend must be running before desktop app
+  4. Use START.bat for quickest launch on Windows
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  🎯 TYPICAL WORKFLOW                                                      │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  Daily Development:
+    1. cd "C:\Users\Yashvardhan Singh\Desktop\chemical-equipment-visualizer"
+    2. python run_project.py --auto
+    3. Work on your project
+    4. Press Ctrl+C when done
+
+  Testing Desktop App Only:
+    1. python run_project.py --backend-only --auto    (Terminal 1)
+    2. python run_project.py --desktop-only --auto    (Terminal 2)
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  ✅ VERIFIED WORKING                                                      │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  ✓ Backend detection on port 8000
+  ✓ Port conflict handling
+  ✓ Auto mode functionality
+  ✓ Process management
+  ✓ Clean shutdown
+  ✓ Virtual environments configured
+  ✓ Dependencies installed
+
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║  Questions? Check START_HERE.md or README_IMPROVEMENTS.md                 ║
+╚═══════════════════════════════════════════════════════════════════════════╝
